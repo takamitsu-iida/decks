@@ -2,7 +2,7 @@
 <!-- markdownlint-disable MD012 -->
 <!-- markdownlint-disable MD036 -->
 
-# AIは取説を見てコンフィグを作れるか？
+# AIは取説を見てconfigを作れるか？
 
 マニュアルをRAGにしてネットワーク機器の設定を作ろうとしたけど、うまくいかなかった、というお話しです
 
@@ -13,10 +13,8 @@
 1. やらないほうがいいこと
 2. 大切にすべきこと
 
-<br>
-
-<div class="textright" style="font-size: 0.6em;">
-AIアイデア供養祭｜configbrainの振り返り<br>
+<div class="slide-footnote">
+AIアイデア供養祭｜ConfigBrainの振り返り<br>
 2026.12.24<br>
 Takamitsu IIDA
 </div>
@@ -41,11 +39,11 @@ Takamitsu IIDA
 
 <br>
 
-**ConfigBrain** = ネットワークの要件から（どのベンダの製品であっても）**詳細設計**ができるツール
+**ConfigBrain** = ネットワークの要件から（どのベンダの製品であっても）**詳細設計ができる**ツール
 
 <br>
 
-**OpsBrain** = ネットワークの要件、詳細設計をもとにして**運用設計**ができるツール
+**OpsBrain** = ネットワークの要件、詳細設計をもとにして**運用設計ができる**ツール
 
 ---
 
@@ -86,8 +84,6 @@ end
 
 # 当初の設計 = ＲＡＧ
 
-<!-- .slide: style="height: 100%; box-sizing: border-box;" -->
-
 なぜRAGを使ったか、理由は単純
 
 <br>
@@ -98,7 +94,7 @@ end
 
 迷うことなくRAGを使った
 
-<div class="textright" style="position: absolute; bottom: 0; right: 0; font-size: 0.6em;">RAG = Retrieval Augmented Generation</div>
+<div class="slide-footnote">RAG = Retrieval Augmented Generation</div>
 
 ---
 
@@ -110,13 +106,20 @@ end
 
 3. 意味の近さを比べられるように数値化してQdrant（ベクトルデータベース）に登録
 
+<br>
+
+> ご参考<br>
+> 海外ベンダのマニュアルはDITA（Darwin Information Typing Architecture）で作られ、HTMLやPDFに変換されたものが公開されていることが多いです。内容が構造化されているため、HTML版も「概念」「手順」「リファレンス」といったトピック単位でセクション分けされているので、Markdownに切り出すのも容易になっています。
+>
+> 一方、日本の製品マニュアルをRAGにするのは、難易度が高くなりがちです。
+
 ---
 
 # コンフィグの作り方
 
 1. 依頼内容の**意味的に近い文章**をベクトルデータベースで探す
 2. 見つけた文章をAIに渡す
-3. AIが根拠付きの設定案を書く
+3. AIがその文章をもとに根拠付きの設定案を書く
 
 <br>
 
@@ -202,7 +205,7 @@ RAGはキーワードで検索する技術なので、ネットワーク分野�
 
 # ConfigBrainはどうなったか
 
-**作るのをあきらめました**
+**作るのをあきらめました**（泣）
 
 何度も作り変えたので、ソースコードは結構な量あります
 
@@ -220,7 +223,7 @@ RAGはキーワードで検索する技術なので、ネットワーク分野�
 
 # その後
 
-一度はあきらめましたが、試しにClaude Codeでやってみたら**あっさりできました！**
+一度はあきらめましたが、試しにClaudeでやってみたら**できました！**
 
 <br>
 
@@ -228,7 +231,7 @@ Claudeの答えは **欲しい情報が見つかるまで言葉を変えて全�
 
 単純なチカラ技だけど、これが強い！
 
-**ConfigBrain2** として再出発しました
+今は **ConfigBrain2** として開発を継続しています
 
 ---
 
