@@ -25,9 +25,9 @@ Takamitsu IIDA
 
 ぼくがSEをやってたときに苦労したことの一つは **その製品の経験者をアサインすること**
 
-- CiscoでもCatalystの経験者は多い、Nexusだとちょっと減る、NCSはだいぶ減る
+- CiscoでもCatalystの経験者は多い、Nexusだとちょっと減る、ACIはだいぶ減る
 - Aruba CXスイッチの経験者はもっと少ない
-- Arrcusだと、もはや絶滅危惧種だと思う
+- Juniperはさらに少ない
 
 <br>
 
@@ -40,10 +40,6 @@ Takamitsu IIDA
 <br>
 
 **ConfigBrain** = ネットワークの要件から（どのベンダの製品であっても）**詳細設計ができる**ツール
-
-<br>
-
-**OpsBrain** = ネットワークの要件、詳細設計をもとにして**運用設計ができる**ツール
 
 ---
 
