@@ -84,7 +84,7 @@ end
 
 <br>
 
-**GeminiがRAGを使え、と言ってたし、Github copilotも同じ意見だったから**
+**GeminiがRAGを使え、と言ってたし、Github copilot(GPT)も同じ意見だったから**
 
 <br>
 
